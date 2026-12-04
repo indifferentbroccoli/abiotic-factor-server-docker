@@ -89,7 +89,7 @@ docker run -d \
 | STEAM_BRANCH      | public                                     | Steam branch to install                                                       |
 | BACKUPS_TO_KEEP   | 2                                          | Number of world backups taken on startup to keep                              |
 | MODS              |                                            | Optional: mod.io mod IDs separated by semicolons, e.g. `6411576;6366173`      |
-| MODIO_TOKEN       |                                            | Optional: [mod.io access token](https://mod.io/me/access-tokens)              |
+| MODIO_TOKEN       |                                            | Optional: [mod.io personal access token only necessary with paid for mods](https://mod.io/me/access-tokens) |
 
 ## Port Forwarding
 
