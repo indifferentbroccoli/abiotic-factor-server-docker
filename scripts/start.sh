@@ -22,8 +22,7 @@ fi
 
 if [ -n "$MODIO_TOKEN" ]; then
   mkdir -p "$SERVER_DIR/AbioticFactor/Saved/mod.io"
-  ln -sfn "$SERVER_DIR/AbioticFactor/Saved/mod.io" "$WINEPREFIX/drive_c/modio"
-  args+=(-ModsDir="C:/modio")
+  args+=("-ModsDir=Z:${SERVER_DIR}/AbioticFactor/Saved/mod.io")
 fi
 
 LogAction "Starting server"
