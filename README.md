@@ -85,11 +85,11 @@ docker run -d \
 | GAME_PORT         | 7777                                       | Game port. Must match the published host port                                 |
 | QUERY_PORT        | 27015                                      | Query port. Must match the published host port                                |
 | WORLD_NAME        | MyWorld                                    | Name of the world save folder                                                 |
-| UPDATE_ON_START   | true                                       | Download and validate server files on every startup. Set to `false` to skip  |
+| UPDATE_ON_START   | true                                       | Download and validate server files on every startup. Set to `false` to skip   |
 | STEAM_BRANCH      | public                                     | Steam branch to install                                                       |
 | BACKUPS_TO_KEEP   | 2                                          | Number of world backups taken on startup to keep                              |
 | MODS              |                                            | Optional: mod.io mod IDs separated by semicolons, e.g. `6411576;6366173`      |
-| MODIO_TOKEN       |                                            | Optional: [mod.io personal access token only necessary with paid for mods](https://mod.io/me/access-tokens) |
+| MODIO_TOKEN       |                                            | Optional: [mod.io personal access token](https://mod.io/me/access#tokens) only necessary with paid for mods |
 
 ## Port Forwarding
 
