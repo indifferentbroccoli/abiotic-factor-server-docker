@@ -38,7 +38,8 @@ LABEL maintainer="support@indifferentbroccoli.com" \
       github="https://github.com/indifferentbroccoli/abiotic-factor-server-docker" \
       dockerhub="https://hub.docker.com/r/indifferentbroccoli/abiotic-factor-server-docker"
 
-ENV HOME=/home/steam \
+ENV XDG_RUNTIME_DIR=/tmp/runtime-steam \
+    HOME=/home/steam \
     WINEARCH=win64 \
     WINEPREFIX=/home/steam/.wine \
     WINEDEBUG=-all \
