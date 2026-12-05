@@ -102,6 +102,9 @@ Forward the following ports to your server:
 > The server advertises its own ports to Steam, so to use different ports change `GAME_PORT`/`QUERY_PORT`
 > and publish them on the same host port, e.g. `7780:7780/udp`. Mapping `7780:7777/udp` will not work.
 
+> [!NOTE]
+> Mods are downloaded fresh with every restart.
+
 ## Support
 
 For issues and questions:
