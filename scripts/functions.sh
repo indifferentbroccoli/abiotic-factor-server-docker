@@ -28,6 +28,8 @@ install_server() {
     return 1
   fi
 
+  /depotdownloader/DepotDownloader -app 1007 -os windows -osarch 64 -dir "$SERVER_DIR/AbioticFactor/Binaries/Win64" -validate
+
   LogSuccess "Server installed"
 }
 
